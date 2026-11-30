@@ -1,10 +1,5 @@
 ## What I build
 
-- [Reela](https://reela.com/) — AI video creation platform.
-- [Pontia](https://pontia.dev/) — Remote control for coding agents.
-
-## Projects
-
 ### [pontia](https://github.com/anthod0/pontia)
 
 [pontia.dev](https://pontia.dev/) · Rust, TypeScript · Apache-2.0
@@ -30,4 +25,4 @@ TypeScript, Bun · MIT
 ## Also
 
 - [singBoost](https://github.com/anthod0/singBoost) — minimal Windows tray launcher for the sing-box core.
-- [product-intel-workflow](https://github.com/anthod0/product-intel-workflow) — Grok Build workflow that turns a product repo into a product-intelligence pack with a dashboard.
+- [skills](https://github.com/anthod0/skills) — personal skills for AI assistants, covering code review, research, documentation, and more.
