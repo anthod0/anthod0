@@ -13,16 +13,8 @@ Pontia gives you a Lead Bot that coordinates coding agents on your own machines 
 - **Carry your preferences across sessions.** Bots on the same device recall past decisions and follow the preferences you keep in `USER.md`.
 - **Connect securely to every device.** Reach any registered machine from anywhere over a direct, end-to-end encrypted connection from your browser.
 
-### [pi-lab](https://github.com/anthod0/pi-lab)
-
-- A set of lightweight, composable pi extensions.
-- 12 packages on npm.
-
-### [better-skills](https://github.com/anthod0/better-skills)
-
-- pnpm-inspired design: content-addressable store with deduplication, profiles, and versioning.
-- Interactive TUI for managing skills, profiles, and clients.
 ## Also
 
-- [singBoost](https://github.com/anthod0/singBoost) — minimal Windows tray launcher for the sing-box core.
-- [skills](https://github.com/anthod0/skills) — personal skills for AI assistants, covering code review, research, documentation, and more.
+- [pi-lab](https://github.com/anthod0/pi-lab) A set of lightweight, composable pi extensions.
+- [singBoost](https://github.com/anthod0/singBoost) minimal Windows tray launcher for the sing-box core.
+- [skills](https://github.com/anthod0/skills) personal skills for AI assistants, covering code review, research, documentation, and more.
